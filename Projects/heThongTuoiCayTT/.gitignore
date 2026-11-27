@@ -18,3 +18,6 @@ __pycache__/
 
 # File nen tai tu Google Drive / Colab (model, anh mau): giai nen vao ai/models, ai/data roi xoa, khong dua len GitHub
 *.zip
+
+# Khoa bi mat Wi-Fi va chung chi AWS IoT (khong bao gio dua len Git)
+include/secrets.h
